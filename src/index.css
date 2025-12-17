@@ -1,0 +1,12 @@
+/* Leaflet overrides for marker icons */
+.leaflet-container {
+  font: inherit;
+  height: 100%;
+  width: 100%;
+}
+
+/* Fix marker icon issue in leaflet */
+.leaflet-container .leaflet-marker-icon,
+.leaflet-container .leaflet-marker-shadow {
+  image-rendering: auto;
+}

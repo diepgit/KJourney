@@ -1,0 +1,22 @@
+{
+  "short_name": "KoreanPWA",
+  "name": "Korean Learning PWA",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#3367D6",
+  "description": "A PWA for learning Korean through AI role-playing conversations set in Seoul."
+}
